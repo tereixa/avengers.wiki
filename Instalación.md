@@ -1,0 +1,6 @@
+### Pasos
+
+1. El primer paso para la instalción será...
+2. En segundo lugar, tendremos que...
+
+Y luego `npm install`
